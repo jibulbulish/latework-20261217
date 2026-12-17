@@ -2,6 +2,9 @@
 """Late to work: the duck family got a standing ovation from the driver."""
 # Ridiculous but sayable to a manager: a train, ducks, applause.
 # The driver's applause is the twist that makes the delay feel witnessed.
+# Ducklings in single file are the one delay nobody can argue with.
+# A manager can picture the tracks, the train and the tiny parade.
+# Sorry comes first so the joke lands as apology, not performance.
 import os
 from pathlib import Path
 TEXT = (
